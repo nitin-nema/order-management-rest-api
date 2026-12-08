@@ -1,0 +1,18 @@
+{
+  "info": {
+    "name": "Order Management REST API",
+    "_postman_id": "e8d93e0a-40a4-4df1-9d13-b83f9a9c3101",
+    "description": "Training collection for GET, POST, PUT, DELETE and REST exception handling.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [{ "key": "baseUrl", "value": "http://localhost:8080" }, { "key": "orderId", "value": "1" }],
+  "item": [
+    { "name": "GET - List orders", "request": { "method": "GET", "url": "{{baseUrl}}/api/v1/orders" } },
+    { "name": "POST - Create order", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\n  \"customerName\": \"Aarav Sharma\",\n  \"productName\": \"Laptop\",\n  \"amount\": 74999.00\n}", "options": { "raw": { "language": "json" } } }, "url": "{{baseUrl}}/api/v1/orders" } },
+    { "name": "GET - Get order by ID", "request": { "method": "GET", "url": "{{baseUrl}}/api/v1/orders/{{orderId}}" } },
+    { "name": "PUT - Update order", "request": { "method": "PUT", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\n  \"customerName\": \"Aarav Sharma\",\n  \"productName\": \"Business Laptop\",\n  \"amount\": 79999.00\n}", "options": { "raw": { "language": "json" } } }, "url": "{{baseUrl}}/api/v1/orders/{{orderId}}" } },
+    { "name": "DELETE - Delete order", "request": { "method": "DELETE", "url": "{{baseUrl}}/api/v1/orders/{{orderId}}" } },
+    { "name": "ERROR - Missing order (404)", "request": { "method": "GET", "url": "{{baseUrl}}/api/v1/orders/99999" } },
+    { "name": "ERROR - Validation (400)", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\n  \"customerName\": \"\",\n  \"productName\": \"Laptop\",\n  \"amount\": 0\n}", "options": { "raw": { "language": "json" } } }, "url": "{{baseUrl}}/api/v1/orders" } }
+  ]
+}
