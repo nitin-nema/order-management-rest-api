@@ -11,12 +11,11 @@ A training-ready Spring Boot REST API demonstrating Eclipse project setup, REST 
 
 ## Import into Eclipse
 1. Install a JDK 17 or newer and Eclipse IDE for Enterprise Java and Web Developers.
-2. Extract this ZIP.
-3. In Eclipse: **File → Import → Maven → Existing Maven Projects**.
-4. Browse to the extracted `order-management-rest-api` folder and select `pom.xml`.
-5. Finish, then right-click project → **Maven → Update Project**.
-6. Run `OrderManagementApplication.java` as **Java Application** (or Spring Boot App if Spring Tools is installed).
-7. Confirm startup in the Console. Base URL: `http://localhost:8080`.
+2. In Eclipse: **File → Import → Maven → Existing Maven Projects**.
+3. Browse to the extracted `order-management-rest-api` folder and select `pom.xml`.
+4. Finish, then right-click project → **Maven → Update Project**.
+5. Run `OrderManagementApplication.java` as **Java Application** (or Spring Boot App if Spring Tools is installed).
+6. Confirm startup in the Console. Base URL: `http://localhost:8080`.
 
 ## API endpoints
 Base path: `/api/v1/orders`
